@@ -92,8 +92,11 @@ _
 
 ### Planejar
 
-_<img width="1214" height="345" alt="image" src="https://github.com/user-attachments/assets/fa793799-06f9-402c-97d3-747b65f72baa" />
-_
+_<img width="1214" height="345" alt="image" src="https://github.com/user-attachments/assets/fa793799-06f9-402c-97d3-747b65f72baa" />_
+
+### Bonûs
+_<img width="664" height="429" alt="image" src="https://github.com/user-attachments/assets/414b4a3c-497f-4eb3-8e5b-80a47e5d1db5" />_
+
 
 ### Como foi para você
 
