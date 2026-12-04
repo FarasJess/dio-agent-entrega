@@ -84,7 +84,7 @@ _<img width="1177" height="534" alt="image" src="https://github.com/user-attachm
 
 ### Estudar
 
-_<img width="1186" height="448" alt="image" src="https://github.com/user-attachments/assets/680dba13-ba3a-4793-aeb6-7dd89ad4e278" />_
+_<img width="792" height="436" alt="image" src="https://github.com/user-attachments/assets/fe86ef2e-2d7d-4a88-9f23-25de0e344386" />_
 
 ### Praticar
 
