@@ -84,7 +84,7 @@ _<img width="1177" height="534" alt="image" src="https://github.com/user-attachm
 
 ### Estudar
 
-_<img width="792" height="436" alt="image" src="https://github.com/user-attachments/assets/fe86ef2e-2d7d-4a88-9f23-25de0e344386" />_
+_<img width="903" height="475" alt="image" src="https://github.com/user-attachments/assets/f751cc8d-27da-4144-9ffb-725a6030179f" />_
 
 ### Praticar
 
@@ -93,7 +93,7 @@ _
 
 ### Planejar
 
-_<img width="1214" height="345" alt="image" src="https://github.com/user-attachments/assets/fa793799-06f9-402c-97d3-747b65f72baa" />_
+_<img width="792" height="436" alt="image" src="https://github.com/user-attachments/assets/fe86ef2e-2d7d-4a88-9f23-25de0e344386" />_
 
 ### Bonûs
 _<img width="664" height="429" alt="image" src="https://github.com/user-attachments/assets/414b4a3c-497f-4eb3-8e5b-80a47e5d1db5" />_
