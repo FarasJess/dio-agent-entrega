@@ -8,6 +8,7 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 2. Siga os passos abaixo, copiando cada prompt para o DIO Agent.
 3. Preencha a seção [Minha entrega](#minha-entrega) e entregue o link da sua cópia na DIO.
 
+
 ## 1. Configure o DIO Agent
 
 - Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
@@ -78,20 +79,22 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+_<img width="1177" height="534" alt="image" src="https://github.com/user-attachments/assets/aba69570-037e-4cee-872b-7db580a18dfa" />_
 
 ### Estudar
 
-_Cole o print da explicação._
+_<img width="1186" height="448" alt="image" src="https://github.com/user-attachments/assets/680dba13-ba3a-4793-aeb6-7dd89ad4e278" />_
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+_<img width="1162" height="462" alt="image" src="https://github.com/user-attachments/assets/8555c539-98cf-49bd-abeb-6d5d02ea29c2" />
+_
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+_<img width="1214" height="345" alt="image" src="https://github.com/user-attachments/assets/fa793799-06f9-402c-97d3-747b65f72baa" />
+_
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+_Nossa, foi uma ótima experiência usar o DIO Agent. Você usou um modelo diferente do meu, então fiquei pensando se tinha feito algo errado, já que o meu estava diferente do seu. Mas o DIO Agent me ajudou a entender por que o meu estava diferente; ele é uma ferramenta maravilhosa para dar suporte. É um excelente parceiro de estudos, planejador e professor._
