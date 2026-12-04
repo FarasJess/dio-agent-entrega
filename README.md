@@ -97,4 +97,4 @@ _
 
 ### Como foi para você
 
-_Nossa, foi uma ótima experiência usar o DIO Agent. Você usou um modelo diferente do meu, então fiquei pensando se tinha feito algo errado, já que o meu estava diferente do seu. Mas o DIO Agent me ajudou a entender por que o meu estava diferente; ele é uma ferramenta maravilhosa para dar suporte. É um excelente parceiro de estudos, planejador e professor._
+_Uau, usar o DIO Agent foi uma ótima experiência. Meus prompts acabaram ficando diferentes dos apresentados no curso, já que utilizei um modelo diferente, mas o DIO Agent me ajudou a entender o porquê dessa diferença; ele é uma ferramenta de apoio maravilhosa, um excelente parceiro de estudos, planejador e professor. Foi um pouco complicado para mim, mas foi uma experiência de aprendizado fantástica._
