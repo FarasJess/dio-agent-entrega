@@ -78,6 +78,7 @@ Objetivo: [tirar uma ideia do papel].
 Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
 
 ### Configure
+_<img width="688" height="451" alt="Captura de tela 2026-12-04 154707" src="https://github.com/user-attachments/assets/f9ca43b2-d881-4c01-a418-299e64c66ac2" />_
 
 _<img width="1177" height="534" alt="image" src="https://github.com/user-attachments/assets/aba69570-037e-4cee-872b-7db580a18dfa" />_
 
