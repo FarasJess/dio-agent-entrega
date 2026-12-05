@@ -88,8 +88,7 @@ _<img width="903" height="475" alt="image" src="https://github.com/user-attachme
 
 ### Praticar
 
-_<img width="1162" height="462" alt="image" src="https://github.com/user-attachments/assets/8555c539-98cf-49bd-abeb-6d5d02ea29c2" />
-_
+_<img width="1162" height="462" alt="image" src="https://github.com/user-attachments/assets/8555c539-98cf-49bd-abeb-6d5d02ea29c2" />_
 
 ### Planejar
 
